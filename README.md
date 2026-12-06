@@ -11,8 +11,8 @@ Frontend Architecture
 - Responsive and business-oriented UI implementation
 
 Backend & Integrations
-- REST API consumption and basic API development
-- Node.js / Express fundamentals
+- REST API consumption and API development
+- Node.js / Express
 - PostgreSQL with Prisma ORM
 - Payment gateway integrations: Stripe and Mercado Pago
 
