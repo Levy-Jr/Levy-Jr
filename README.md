@@ -24,6 +24,6 @@ Infrastructure
 
 ## Links
 
-- Portfolio: [levyjr.com](https://levyjr.com)
+- Portfolio: [levyjr.com](https://levyjr.com/github-readme)
 - Studio: [okacodes.com](https://okacodes.com)
 - Email: levyjrdev@gmail.com
